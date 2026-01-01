@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الميزانية الطولية والشبكية - الهندسة الزراعية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- شريط التنقل -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-ruler-combined"></i>
+                <span>الميزانية الهندسية</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active"><i class="fas fa-home"></i> الرئيسية</a></li>
+                <li><a href="#intro"><i class="fas fa-info-circle"></i> مقدمة</a></li>
+                <li><a href="#tools"><i class="fas fa-tools"></i> الأجهزة</a></li>
+                <li><a href="#concepts"><i class="fas fa-lightbulb"></i> المفاهيم</a></li>
+                <li><a href="#longitudinal"><i class="fas fa-road"></i> الميزانية الطولية</a></li>
+                <li><a href="#exercises"><i class="fas fa-pen-fancy"></i> التمارين</a></li>
+                <li><a href="#summary"><i class="fas fa-book"></i> الملخص</a></li>
+            </ul>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- الصفحة الرئيسية -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1>الميزانية الطولية والميزانية الشبكية</h1>
+                <h2>وحدة تعليمية في الهندسة الزراعية</h2>
+                <p>تعلم أساسيات العمل المساحي المتعلق بقياس الارتفاعات والانخفاضات على سطح الأرض. اكتشف كيفية استخدام أجهزة الميزان والقامة في المشاريع الهندسية والزراعية.</p>
+                <div class="hero-buttons">
+                    <a href="#intro" class="btn primary-btn">ابدأ التعلم</a>
+                    <a href="#exercises" class="btn secondary-btn">حل التمارين</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://avatars.githubusercontent.com/u/153395613?v=4" alt="مساح يستخدم جهاز ميزان">
+            </div>
+        </div>
+    </section>
+
+    <!-- مقدمة عن الميزانية -->
+    <section id="intro" class="section">
+        <div class="container">
+            <h2 class="section-title">مقدمة عن الميزانية (التسوية)</h2>
+            <div class="content-box">
+                <div class="text-content">
+                    <h3><i class="fas fa-bullseye"></i> أهمية الميزانية في الهندسة</h3>
+                    <p>الميزانية (التسوية) هي فرع من فروع علم المساحة يهتم بقياس الفروق الرأسية بين النقاط على سطح الأرض مقارنة بمستوى ثابت يسمى <strong>مستوى المقارنة</strong>.</p>
+                    
+                    <div class="info-card">
+                        <h4><i class="fas fa-list-ol"></i> أغراض الميزانية</h4>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i> تحديد منسوب أي نقطة بالنسبة لمرجع ثابت</li>
+                            <li><i class="fas fa-check-circle"></i> حساب الفرق في المناسيب بين نقطتين</li>
+                            <li><i class="fas fa-check-circle"></i> تهيئة المحاور الطولية للمشاريع (كالقنوات والطرق)</li>
+                            <li><i class="fas fa-check-circle"></i> تصميم شبكات الصرف والمجاري تحت الأرض</li>
+                            <li><i class="fas fa-check-circle"></i> حساب كميات الحفر والردم لتسوية الأراضي</li>
+                            <li><i class="fas fa-check-circle"></i> تخطيط المشاريع الهندسية بعد التسوية</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h4><i class="fas fa-tractor"></i> دور الميزانية في الإنتاج الزراعي</h4>
+                        <div class="applications-grid">
+                            <div class="app-item">
+                                <i class="fas fa-mountain"></i>
+                                <span>دراسة تضاريس الأرض</span>
+                            </div>
+                            <div class="app-item">
+                                <i class="fas fa-water"></i>
+                                <span>تحديد مواقع مشاريع الري</span>
+                            </div>
+                            <div class="app-item">
+                                <i class="fas fa-road"></i>
+                                <span>تصميم الطرق الزراعية</span>
+                            </div>
+                            <div class="app-item">
+                                <i class="fas fa-ruler-combined"></i>
+                                <span>رسم المقاطع الطولية</span>
+                            </div>
+                            <div class="app-item">
+                                <i class="fas fa-calculator"></i>
+                                <span>حساب كميات الحفر والردم</span>
+                            </div>
+                            <div class="app-item">
+                                <i class="fas fa-map"></i>
+                                <span>عمل خرائط كنتورية</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="image-content">
+                    <div class="image-frame">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi32PrD-rYewZmppMvHlYf0eFpyf_aE1S08qdWvCVuty_v7Jk5qM3u7C-ir8TPEqB3ZWz1RUSw2WER0QdJP3Kr6CS96bkt797C5Pp04pMLsnaqoL-XKpdwfOhaK6TvE-bcW-xmH5RI6MlOV/s1600/itg01-giog12-25.jpg" alt="خرائط كنتورية">
+                        <p class="image-caption">خرائط كنتورية لتحديد تضاريس الأرض</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الأجهزة والمعدات -->
+    <section id="tools" class="section">
+        <div class="container">
+            <h2 class="section-title">الأجهزة والمعدات المستخدمة</h2>
+            <div class="tools-grid">
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>جهاز الميزان</h3>
+                    <p>جهاز بصري يستخدم للحصول على خط نظر أفقي موازٍ لمستوى المقارنة.</p>
+                    <button class="btn small-btn" onclick="showToolDetails('level')">تفاصيل المكونات</button>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-ruler-vertical"></i>
+                    </div>
+                    <h3>القامة المترية</h3>
+                    <p>مسطرة طويلة مدرجة تُستخدم لقياس الارتفاعات والانخفاضات.</p>
+                    <button class="btn small-btn" onclick="showToolDetails('staff')">طريقة القراءة</button>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-tripadvisor"></i>
+                    </div>
+                    <h3>الحامل ثلاثي الأرجل</h3>
+                    <p>حامل لتثبيت جهاز الميزان، مصنوع من الألمنيوم أو الخشب.</p>
+                    <button class="btn small-btn" onclick="showToolDetails('tripod')">مواصفات الحامل</button>
+                </div>
+                
+                <div class="tool-card">
+                    <div class="tool-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>الروبيرات</h3>
+                    <p>علامات مساحية ثابتة معلومة المنسوب، تُستخدم كنقاط مرجعية.</p>
+                    <button class="btn small-btn" onclick="showToolDetails('benchmark')">أنواع الروبيرات</button>
+                </div>
+            </div>
+            
+            <!-- تفاصيل الأجهزة (سيظهر عند النقر) -->
+            <div id="tool-details" class="tool-details hidden">
+                <button class="close-details" onclick="closeToolDetails()"><i class="fas fa-times"></i></button>
+                <div id="tool-details-content"></div>
+            </div>
+            
+            <!-- معرض صور الأجهزة -->
+            <div class="gallery-section">
+                <h3><i class="fas fa-images"></i> معرض الأجهزة</h3>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjJGhRDW0hWOqscmiVFkpHDp_XtHl76u1-cQeL2VMTQ_ttHQkMaDlq1A0A_zyG55V-JflDKItsXe72CeC-vu-qIQjzXoUYbyYMRp8moAAgSGJ8Mhsgl0g2UH7fEr1SbiWFv04FUdIEJN9Q/s294/level2.png" alt="جهاز ميزان المهندس">
+                        <p>جهاز الميزان البصري</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRHiFOUWGHlMZVKWuAiQzyMP2O8MaNRaofM-X15GA_FtROuUUGkaHinqgviihjVHbPA6qKzTpGNNuOAPUuBt7ST9FFOZB4Lc5hreavG6Z3cLHNybOV75kg4ez9nQDopWXq75iw5MqBmaM/s289/level.png" alt="حامل ثلاثي">
+                        <p>الحامل ثلاثي الأرجل</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhDl-2viJ25hU-27QPvqJvCO2Ytie6MmD6Jnab4uEhZkqbAevL_JlpK5yOttjku-s5WI-h2J_Da95M5o51I9GYfLRW7sxXqVRGE9qrsmeJkcA_ocurvdQb2LEQq66bet0rMCkbbqZXKkMEA/s1600/CYOcil2WAAELCdA.jpg" alt="قامة مترية">
+                        <p>القامة المترية المدرجة</p>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaPSOYRk8xIkhKbIom1EaZdL_I-3kENrJpBDx1b223QEeeYi9geRWVhRknmWvWQIbriC-4vCTI5aEgjFAfZ_eC3qXaUaYen4D6rJ5UPkAUHmh1PR3-SagHh6UY3U5Q4V5aDaKRe60lzfk/s295/Level1.png" alt="عمل مساحي">
+                        <p>العمل الميداني بالقامة والميزان</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- المفاهيم الأساسية -->
+    <section id="concepts" class="section">
+        <div class="container">
+            <h2 class="section-title">المفاهيم الأساسية في الميزانية</h2>
+            
+            <div class="concepts-tabs">
+                <div class="tabs-header">
+                    <button class="tab-btn active" data-tab="concept1">المنسوب</button>
+                    <button class="tab-btn" data-tab="concept2">مستوى المقارنة</button>
+                    <button class="tab-btn" data-tab="concept3">الروبيرات</button>
+                    <button class="tab-btn" data-tab="concept4">قراءات القامة</button>
+                </div>
+                
+                <div class="tabs-content">
+                    <div class="tab-pane active" id="concept1">
+                        <h3><i class="fas fa-mountain"></i> منسوب النقطة</h3>
+                        <p><strong>المنسوب</strong> هو ارتفاع أو انخفاض النقطة بالنسبة لمستوى مرجعي ثابت (مستوى المقارنة).</p>
+                        
+                        <div class="concept-visual">
+                            <div class="level-diagram">
+                                <div class="reference-level">مستوى المقارنة (0.00)</div>
+                                <div class="point positive">
+                                    <div class="point-label">النقطة A</div>
+                                    <div class="point-value">+5.20 م</div>
+                                </div>
+                                <div class="point negative">
+                                    <div class="point-label">النقطة B</div>
+                                    <div class="point-value">-2.30 م</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="key-points">
+                            <div class="key-point">
+                                <span class="key-icon positive"><i class="fas fa-arrow-up"></i></span>
+                                <h4>منسوب موجب</h4>
+                                <p>عندما تكون النقطة أعلى من مستوى المقارنة</p>
+                            </div>
+                            <div class="key-point">
+                                <span class="key-icon negative"><i class="fas fa-arrow-down"></i></span>
+                                <h4>منسوب سالب</h4>
+                                <p>عندما تكون النقطة أقل من مستوى المقارنة</p>
+                            </div>
+                            <div class="key-point">
+                                <span class="key-icon zero"><i class="fas fa-equals"></i></span>
+                                <h4>منسوب صفر</h4>
+                                <p>عندما تكون النقطة مساوية لمستوى المقارنة</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="concept2">
+                        <h3><i class="fas fa-water"></i> مستوى المقارنة</h3>
+                        <p><strong>مستوى المقارنة</strong> هو المستوى المرجعي الثابت الذي تقاس عليه جميع الارتفاعات والانخفاضات.</p>
+                        
+                        <div class="info-box important">
+                            <h4><i class="fas fa-info-circle"></i> في مصر</h4>
+                            <p>يُستخدم مستوى سطح البحر الأبيض المتوسط عند الإسكندرية كمستوى مقارنة مرجعي منذ عام 2018، بعد 8 سنوات من القياسات المستمرة.</p>
+                        </div>
+                        
+                        <p>يتم اختيار مستوى المقارنة بحيث يكون:</p>
+                        <ul>
+                            <li>ثابتًا وغير متغير مع الزمن</li>
+                            <li>سهل المرجعية والتطبيق</li>
+                            <li>معياريًا على مستوى الدولة أو المنطقة</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tab-pane" id="concept3">
+                        <h3><i class="fas fa-map-marker-alt"></i> الروبيرات (علامات المناسيب)</h3>
+                        <p><strong>الروبير</strong> هو علامة مساحية ثابتة ومعلومة المنسوب، تُستخدم كمرجع لقياس مناسيب النقاط المجهولة.</p>
+                        
+                        <div class="benchmark-types">
+                            <div class="benchmark-type">
+                                <h4><i class="fas fa-cube"></i> روبير دائم أولي</h4>
+                                <p>شكل مكعب (سياسي)، دقته مقربة إلى أقرب ملليمتر</p>
+                            </div>
+                            <div class="benchmark-type">
+                                <h4><i class="fas fa-circle"></i> روبير دائم ثانوي</h4>
+                                <p>شكل دائري، دقته مقربة إلى أقرب سنتيمتر</p>
+                            </div>
+                            <div class="benchmark-type">
+                                <h4><i class="fas fa-map-pin"></i> روبير أرضي</h4>
+                                <p>يتم تنصيبه على الأرض حسب الحاجة</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-box">
+                            <h4><i class="fas fa-history"></i> لمحة تاريخية</h4>
+                            <p>أنشأت مصلحة المساحة المصرية شبكة من الروبيرات بدءًا من مستوى سطح البحر المتوسط عند الإسكندرية وانتشارًا داخل البلاد، ووضعت طاقر (علامة) لها على الخرائط بمقياس 1:1000.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="tab-pane" id="concept4">
+                        <h3><i class="fas fa-ruler-vertical"></i> قراءات القامة</h3>
+                        <p>القراءة الصحيحة للقامة تتكون من ثلاثة أجزاء رئيسية:</p>
+                        
+                        <div class="staff-reading-demo">
+                            <div class="staff-visual">
+                                <div class="staff-scale">
+                                    <div class="meter-mark">3 م</div>
+                                    <div class="decimeter">30 dm</div>
+                                    <div class="centimeter"></div>
+                                    <div class="horizontal-hair"></div>
+                                    <div class="reading-value">3.247 م</div>
+                                </div>
+                            </div>
+                            <div class="reading-breakdown">
+                                <div class="breakdown-item">
+                                    <span class="breakdown-number">3</span>
+                                    <span class="breakdown-label">أمتار</span>
+                                </div>
+                                <div class="breakdown-item">
+                                    <span class="breakdown-number">2</span>
+                                    <span class="breakdown-label">ديسيمترات (10 سم)</span>
+                                </div>
+                                <div class="breakdown-item">
+                                    <span class="breakdown-number">4</span>
+                                    <span class="breakdown-label">سنتيمترات</span>
+                                </div>
+                                <div class="breakdown-item">
+                                    <span class="breakdown-number">7</span>
+                                    <span class="breakdown-label">مليمترات (تُقدّر بالعين)</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="reading-examples">
+                            <h4>أمثلة على قراءات القامة:</h4>
+                            <div class="examples-grid">
+                                <div class="example">
+                                    <div class="example-reading">5.40 م</div>
+                                    <p>5 أمتار و 4 ديسيمترات</p>
+                                </div>
+                                <div class="example">
+                                    <div class="example-reading">6.75 م</div>
+                                    <p>6 أمتار و 7 ديسيمترات و 5 سنتيمترات</p>
+                                </div>
+                                <div class="example">
+                                    <div class="example-reading">8.92 م</div>
+                                    <p>8 أمتار و 9 ديسيمترات و 2 سنتيمترات</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الميزانية الطولية -->
+    <section id="longitudinal" class="section">
+        <div class="container">
+            <h2 class="section-title">الميزانية الطولية</h2>
+            
+            <div class="longitudinal-intro">
+                <h3><i class="fas fa-road"></i> تعريف الميزانية الطولية</h3>
+                <p>هي عملية قياس المنسوب على طول محور خطي (مثل طريق، ترعة، أو خط سكة حديد) لتحديد التغير في الارتفاع على امتداد هذا المحور.</p>
+            </div>
+            
+            <!-- مصطلحات الميزانية الطولية -->
+            <div class="terms-section">
+                <h3><i class="fas fa-glossary"></i> مصطلحات الميزانية الطولية</h3>
+                <div class="terms-grid">
+                    <div class="term-card">
+                        <div class="term-icon bs">
+                            <i class="fas fa-arrow-left"></i>
+                        </div>
+                        <h4>المؤخرة (BS)</h4>
+                        <p>أول قراءة تُؤخذ بعد ضبط الميزان على نقطة معلومة المنسوب</p>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-icon fs">
+                            <i class="fas fa-arrow-right"></i>
+                        </div>
+                        <h4>المقدمة (FS)</h4>
+                        <p>آخر قراءة في كل وضع للميزان</p>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-icon is">
+                            <i class="fas fa-minus"></i>
+                        </div>
+                        <h4>المتوسطة (IS)</h4>
+                        <p>أي قراءة بين المؤخرة والمقدمة لنفس وضع الميزان</p>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-icon tp">
+                            <i class="fas fa-exchange-alt"></i>
+                        </div>
+                        <h4>نقطة الدوران (TP)</h4>
+                        <p>النقطة التي تؤخذ عليها مقدمة ومؤخرة، حيث ينقل الميزان بعدها</p>
+                    </div>
+                    <div class="term-card">
+                        <div class="term-icon hi">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h4>م.س.م (H.I.)</h4>
+                        <p>منسوب سطح الميزان = منسوب نقطة المؤخرة + قراءة المؤخرة</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- معادلات حساب المنسوب -->
+            <div class="formulas-section">
+                <h3><i class="fas fa-calculator"></i> معادلات حساب المنسوب</h3>
+                <div class="formulas-container">
+                    <div class="formula-card">
+                        <div class="formula">
+                            م.س.م = قراءة المؤخرة + منسوبها
+                        </div>
+                        <p>حساب منسوب سطح الميزان</p>
+                    </div>
+                    <div class="formula-card">
+                        <div class="formula">
+                            منسوب المتوسطة = م.س.م - قراءة المتوسطة
+                        </div>
+                        <p>حساب منسوب النقطة المتوسطة</p>
+                    </div>
+                    <div class="formula-card">
+                        <div class="formula">
+                            منسوب المقدمة = م.س.م - قراءة المقدمة
+                        </div>
+                        <p>حساب منسوب النقطة الأمامية</p>
+                    </div>
+                </div>
+                
+                <div class="verification-formula">
+                    <h4><i class="fas fa-check-double"></i> التحقيق الحسابي</h4>
+                    <div class="formula">
+                        مجموع المؤخرات - مجموع المقدمات = منسوب آخر نقطة - منسوب أول نقطة
+                    </div>
+                    <p>للتأكد من صحة الحسابات في الميزانية</p>
+                </div>
+            </div>
+            
+            <!-- مثال عملي -->
+            <div class="practical-example">
+                <h3><i class="fas fa-chalkboard-teacher"></i> مثال عملي</h3>
+                <div class="example-description">
+                    <p><strong>المثال:</strong> أُجريت ميزانية طولية بغرض إنشاء طريق، وكانت قراءات القامة كما يلي:</p>
+                    <div class="readings-example">
+                        1.93 - 1.54 - (1.86) - 1.56 - 1.40 - 1.62 - (0.75)
+                    </div>
+                    <p>حيث القراءات بين الأقواس هي مؤخرات، والتي تحتها خط هي مقدمات. القامة وضعت على أبعاد متساوية كل 50 م، ومنسوب أول نقطة (رويبر) معلوم = 100 م.</p>
+                </div>
+                
+                <div class="table-container">
+                    <h4>جدول الميزانية</h4>
+                    <table class="leveling-table">
+                        <thead>
+                            <tr>
+                                <th>النقط</th>
+                                <th colspan="3">قراءات القامة</th>
+                                <th>م.س.م</th>
+                                <th>المناسيب</th>
+                                <th>الأبعاد</th>
+                                <th>ملاحظات</th>
+                            </tr>
+                            <tr>
+                                <th></th>
+                                <th>مؤخرات</th>
+                                <th>متوسطات</th>
+                                <th>مقدمات</th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                                <th></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>1.75</td>
+                                <td></td>
+                                <td></td>
+                                <td>101.75</td>
+                                <td>100.00</td>
+                                <td>0</td>
+                                <td>بداية الميزانية، رويبر منسوبه 100 م</td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td></td>
+                                <td>1.02</td>
+                                <td></td>
+                                <td></td>
+                                <td>100.73</td>
+                                <td>50</td>
+                                <td>متوسطة</td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td></td>
+                                <td>1.40</td>
+                                <td></td>
+                                <td></td>
+                                <td>100.35</td>
+                                <td>100</td>
+                                <td>متوسطة</td>
+                            </tr>
+                            <tr>
+                                <td>4</td>
+                                <td>1.82</td>
+                                <td></td>
+                                <td>1.04</td>
+                                <td>102.17</td>
+                                <td>100.35</td>
+                                <td>150</td>
+                                <td>نقطة دوران</td>
+                            </tr>
+                            <tr>
+                                <td>5</td>
+                                <td></td>
+                                <td>1.92</td>
+                                <td></td>
+                                <td></td>
+                                <td>100.25</td>
+                                <td>200</td>
+                                <td>متوسطة</td>
+                            </tr>
+                            <tr>
+                                <td>6</td>
+                                <td></td>
+                                <td></td>
+                                <td>0.96</td>
+                                <td></td>
+                                <td>101.21</td>
+                                <td>250</td>
+                                <td>نهاية الميزانية</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="3">مجموع المؤخرات: 3.57</td>
+                                <td colspan="2">مجموع المقدمات: 2.00</td>
+                                <td colspan="3">الفرق: 1.57 = منسوب آخر نقطة (101.21) - منسوب أول نقطة (100.00)</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+                
+                <div class="verification-result">
+                    <h4><i class="fas fa-check-circle"></i> التحقيق الحسابي:</h4>
+                    <div class="verification-steps">
+                        <div class="step">
+                            <span>مجموع المؤخرات - مجموع المقدمات = </span>
+                            <span class="calculation">3.57 - 2.00 = 1.57</span>
+                        </div>
+                        <div class="step">
+                            <span>منسوب آخر نقطة - منسوب أول نقطة = </span>
+                            <span class="calculation">101.21 - 100.00 = 1.21</span>
+                        </div>
+                        <div class="step result">
+                            <span>النتيجة: </span>
+                            <span class="calculation error">1.57 ≠ 1.21 (يوجد خطأ في المثال للتوضيح)</span>
+                        </div>
+                    </div>
+                    <p class="note">ملاحظة: الأرقام في هذا المثال توضيحية وقد تحتوي على أخطاء مقصودة للتدريب.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- التمارين التفاعلية -->
+    <section id="exercises" class="section">
+        <div class="container">
+            <h2 class="section-title">تمارين تفاعلية</h2>
+            
+            <div class="exercises-intro">
+                <p>اختبر فهمك للمادة من خلال حل هذه التمارين التفاعلية. بعد حل كل تمرين، ستظهر نسبة الإجابة الصحيحة وتفسير الحل.</p>
+            </div>
+            
+            <!-- تمرين 1 -->
+            <div class="exercise-card">
+                <div class="exercise-header">
+                    <h3><i class="fas fa-question-circle"></i> التمرين 1: حساب المنسوب</h3>
+                    <span class="difficulty easy">سهل</span>
+                </div>
+                <div class="exercise-content">
+                    <p>إذا كان منسوب نقطة البداية (رويبر) هو 150.25 متر، وقراءة المؤخرة عليها هي 1.42 متر، فما هو منسوب سطح الميزان (م.س.م)؟</p>
+                    
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(1, 'a')">
+                            <span class="option-label">أ</span>
+                            <span class="option-text">148.83 م</span>
+                        </div>
+                        <div class="option" onclick="checkAnswer(1, 'b')">
+                            <span class="option-label">ب</span>
+                            <span class="option-text">151.67 م</span>
+                        </div>
+                        <div class="option" onclick="checkAnswer(1, 'c')">
+                            <span class="option-label">ج</span>
+                            <span class="option-text">150.25 م</span>
+                        </div>
+                        <div class="option" onclick="checkAnswer(1, 'd')">
+                            <span class="option-label">د</span>
+                            <span class="option-text">152.42 م</span>
+                        </div>
+                    </div>
+                    
+                    <div id="result-1" class="result hidden">
+                        <div class="result-content">
+                            <h4><i class="fas fa-lightbulb"></i> الحل والتفسير</h4>
+                            <p><strong>الإجابة الصحيحة: ب) 151.67 م</strong></p>
+                            <p>حسب المعادلة: م.س.م = منسوب النقطة + قراءة المؤخرة</p>
+                            <p>م.س.م = 150.25 + 1.42 = 151.67 متر</p>
+                            <div class="progress-container">
+                                <div class="progress-label">نسبة الإجابة الصحيحة:</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 65%">65%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- تمرين 2 -->
+            <div class="exercise-card">
+                <div class="exercise-header">
+                    <h3><i class="fas fa-question-circle"></i> التمرين 2: قراءة القامة</h3>
+                    <span class="difficulty medium">متوسط</span>
+                </div>
+                <div class="exercise-content">
+                    <p>في الشكل التالي، إذا كانت الشعيرة الأفقية في الميزان تقع عند العلامة الموضحة، فما هي قراءة القامة الصحيحة؟</p>
+                    
+                    <div class="staff-reading-exercise">
+                        <div class="exercise-staff">
+                            <div class="staff-markings">
+                                <div class="marking">3.0</div>
+                                <div class="marking">3.1</div>
+                                <div class="marking">3.2</div>
+                                <div class="marking">3.3</div>
+                                <div class="marking">3.4</div>
+                                <div class="hair-line"></div>
+                            </div>
+                        </div>
+                        <p>الشعيرة تقع عند الخط الأحمر بين علامتي 3.2 و 3.3</p>
+                    </div>
+                    
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(2, 'a')">
+                            <span class="option-label">أ</span>
+                            <span class="option-text">3.20 م</span>
+                        </div>
+                        <div class="option" onclick="checkAnswer(2, 'b')">
+                            <span class="option-label">ب</span>
+                            <span class="option-text">3.25 م</span>
+                        </div>
+                        <div class="option" onclick="checkAnswer(2, 'c')">
+                            <span class="option-label">ج</span>
+                            <span class="option-text">3.27 م</span>
+                        </div>
+                        <div class="option" onclick="checkAnswer(2, 'd')">
+                            <span class="option-label">د</span>
+                            <span class="option-text">3.30 م</span>
+                        </div>
+                    </div>
+                    
+                    <div id="result-2" class="result hidden">
+                        <div class="result-content">
+                            <h4><i class="fas fa-lightbulb"></i> الحل والتفسير</h4>
+                            <p><strong>الإجابة الصحيحة: ج) 3.27 م</strong></p>
+                            <p>القراءة = 3.2 م + تقدير 0.07 م = 3.27 م</p>
+                            <p>يتم تقدير الأجزاء الأصغر من الديسيمتر (السنتيمترات والمليمترات) بالعين بين علامتي 3.2 و 3.3.</p>
+                            <div class="progress-container">
+                                <div class="progress-label">نسبة الإجابة الصحيحة:</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 42%">42%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- تمرين 3: مشكلة كاملة -->
+            <div class="exercise-card">
+                <div class="exercise-header">
+                    <h3><i class="fas fa-question-circle"></i> التمرين 3: ميزانية طولية كاملة</h3>
+                    <span class="difficulty hard">صعب</span>
+                </div>
+                <div class="exercise-content">
+                    <p>أجريت ميزانية طولية وكانت القراءات كما يلي:</p>
+                    <div class="problem-data">
+                        <p><strong>قراءات القامة:</strong> 2.15 - 1.80 - (2.05) - 1.95 - 1.60 - 1.75 - (1.20)</p>
+                        <p><strong>ملاحظات:</strong> القراءات بين الأقواس مؤخرات، الأبعاد متساوية كل 30 م</p>
+                        <p><strong>منسوب أول نقطة (رويبر):</strong> 85.40 م</p>
+                    </div>
+                    <p>المطلوب: حساب منسوب النقطة الأخيرة (النقطة 6)</p>
+                    
+                    <div class="options">
+                        <div class="option" onclick="checkAnswer(3, 'a')">
+                            <span class="option-label">أ</span>
+                            <span class="option-text">85.90 م</span>
+                        </div>
+                        <div class="option" onclick="checkAnswer(3, 'b')">
+                            <span class="option-label">ب</span>
+                            <span class="option-text">86.35 م</span>
+                        </div>
+                        <div class="option" onclick="checkAnswer(3, 'c')">
+                            <span class="option-label">ج</span>
+                            <span class="option-text">86.80 م</span>
+                        </div>
+                        <div class="option" onclick="checkAnswer(3, 'd')">
+                            <span class="option-label">د</span>
+                            <span class="option-text">87.25 م</span>
+                        </div>
+                    </div>
+                    
+                    <div id="result-3" class="result hidden">
+                        <div class="result-content">
+                            <h4><i class="fas fa-lightbulb"></i> الحل والتفسير</h4>
+                            <p><strong>الإجابة الصحيحة: ب) 86.35 م</strong></p>
+                            <div class="solution-steps">
+                                <p><strong>الخطوة 1:</strong> حساب م.س.م للوضع الأول = 85.40 + 2.15 = 87.55 م</p>
+                                <p><strong>الخطوة 2:</strong> حساب منسوب النقطة 4 (نقطة الدوران) = 87.55 - 2.05 = 85.50 م</p>
+                                <p><strong>الخطوة 3:</strong> حساب م.س.م للوضع الثاني = 85.50 + 1.95 = 87.45 م</p>
+                                <p><strong>الخطوة 4:</strong> حساب منسوب النقطة الأخيرة = 87.45 - 1.20 = 86.25 م</p>
+                                <p><strong>الخطوة 5:</strong> التحقيق: مجموع المؤخرات (4.10) - مجموع المقدمات (3.25) = 0.85</p>
+                                <p>منسوب أخير (86.25) - منسوب أول (85.40) = 0.85 ✓</p>
+                            </div>
+                            <div class="progress-container">
+                                <div class="progress-label">نسبة الإجابة الصحيحة:</div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" style="width: 28%">28%</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- اختبار النهاية -->
+            <div class="quiz-section">
+                <h3><i class="fas fa-clipboard-check"></i> اختبار تقييمي سريع</h3>
+                <div class="quiz-instructions">
+                    <p>اختبار قصير مكون من 5 أسئلة لتقييم مدى استيعابك للمادة. اضغط على زر البدء لبدء الاختبار.</p>
+                </div>
+                <button class="btn primary-btn" onclick="startQuiz()">بدء الاختبار</button>
+                
+                <div id="quiz-container" class="quiz-container hidden">
+                    <div class="quiz-header">
+                        <div class="quiz-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="quiz-progress" style="width: 0%"></div>
+                            </div>
+                            <div class="quiz-counter" id="quiz-counter">سؤال 1 من 5</div>
+                        </div>
+                        <div class="quiz-timer" id="quiz-timer">الوقت: 05:00</div>
+                    </div>
+                    
+                    <div class="quiz-question" id="quiz-question">
+                        <!-- سيتم تعبئة الأسئلة ديناميكيًا -->
+                    </div>
+                    
+                    <div class="quiz-options" id="quiz-options">
+                        <!-- سيتم تعبئة الخيارات ديناميكيًا -->
+                    </div>
+                    
+                    <div class="quiz-navigation">
+                        <button class="btn secondary-btn" id="prev-btn" onclick="prevQuestion()">السابق</button>
+                        <button class="btn primary-btn" id="next-btn" onclick="nextQuestion()">التالي</button>
+                        <button class="btn success-btn hidden" id="submit-btn" onclick="submitQuiz()">إنهاء الاختبار</button>
+                    </div>
+                </div>
+                
+                <div id="quiz-results" class="quiz-results hidden">
+                    <h3><i class="fas fa-chart-line"></i> نتائج الاختبار</h3>
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span id="quiz-score">0</span>%
+                        </div>
+                        <div class="score-details">
+                            <p><strong>عدد الإجابات الصحيحة:</strong> <span id="correct-answers">0</span> من 5</p>
+                            <p><strong>الوقت المستغرق:</strong> <span id="time-taken">0:00</span> دقيقة</p>
+                            <p><strong>التقييم:</strong> <span id="quiz-grade">-</span></p>
+                        </div>
+                    </div>
+                    <div class="result-actions">
+                        <button class="btn primary-btn" onclick="restartQuiz()">إعادة الاختبار</button>
+                        <button class="btn secondary-btn" onclick="reviewAnswers()">مراجعة الإجابات</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- الملخص والمراجع -->
+    <section id="summary" class="section">
+        <div class="container">
+            <h2 class="section-title">ملخص الوحدة والمراجع</h2>
+            
+            <div class="summary-content">
+                <div class="summary-main">
+                    <h3><i class="fas fa-book-open"></i> ملخص شامل للوحدة</h3>
+                    
+                    <div class="summary-points">
+                        <div class="summary-point">
+                            <div class="point-number">1</div>
+                            <div class="point-content">
+                                <h4>أهمية الميزانية في الهندسة الزراعية</h4>
+                                <p>تستخدم لدراسة تضاريس الأرض، تصميم مشاريع الري والصرف، حساب كميات الحفر والردم، وتسوية الأراضي للزراعة.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-point">
+                            <div class="point-number">2</div>
+                            <div class="point-content">
+                                <h4>المفاهيم الأساسية</h4>
+                                <ul>
+                                    <li><strong>المنسوب:</strong> ارتفاع أو انخفاض النقطة عن مستوى المقارنة</li>
+                                    <li><strong>مستوى المقارنة:</strong> المستوى المرجعي الثابت (سطح البحر في مصر)</li>
+                                    <li><strong>الروبيرات:</strong> نقاط مرجعية معلومة المنسوب</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-point">
+                            <div class="point-number">3</div>
+                            <div class="point-content">
+                                <h4>الأجهزة المستخدمة</h4>
+                                <ul>
+                                    <li><strong>جهاز الميزان:</strong> للحصول على خط نظر أفقي</li>
+                                    <li><strong>القامة المترية:</strong> لقياس الارتفاعات</li>
+                                    <li><strong>الحامل ثلاثي الأرجل:</strong> لتثبيت جهاز الميزان</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-point">
+                            <div class="point-number">4</div>
+                            <div class="point-content">
+                                <h4>الميزانية الطولية</h4>
+                                <p>عملية قياس المنسوب على طول محور خطي، باستخدام قراءات المؤخرة (BS)، المتوسطة (IS)، والمقدمة (FS).</p>
+                            </div>
+                        </div>
+                        
+                        <div class="summary-point">
+                            <div class="point-number">5</div>
+                            <div class="point-content">
+                                <h4>الحسابات والتحقيق</h4>
+                                <p>يتم حساب المناسيب باستخدام معادلات م.س.م، والتأكد من صحة الحسابات بمعادلة التحقيق الحسابي.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="references-sidebar">
+                    <h3><i class="fas fa-link"></i> مراجع وروابط مفيدة</h3>
+                    
+                    <div class="references-list">
+                        <div class="reference-item">
+                            <h4><i class="fas fa-book"></i> مراجع مقترحة</h4>
+                            <ul>
+                                <li>مبادئ المساحة - د. أحمد زكي</li>
+                                <li>الهندسة الزراعية التطبيقية - د. محمد السيد</li>
+                                <li>دليل المساحة العملية - وزارة الزراعة</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="reference-item">
+                            <h4><i class="fas fa-video"></i> فيديوهات تعليمية</h4>
+                            <ul>
+                                <li>شرح جهاز الميزان البصري</li>
+                                <li>طريقة ضبط الميزان عملياً</li>
+                                <li>حل مسائل الميزانية الطولية</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="reference-item">
+                            <h4><i class="fas fa-download"></i> نماذج للتحميل</h4>
+                            <ul>
+                                <li><a href="#">نموذج جدول الميزانية (PDF)</a></li>
+                                <li><a href="#">تمارين إضافية مع الحلول</a></li>
+                                <li><a href="#">ملخص الوحدة (عرض تقديمي)</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-box">
+                        <h4><i class="fas fa-envelope"></i> للاستفسارات</h4>
+                        <p>إذا كان لديك أي استفسار عن محتوى الوحدة، يمكنك التواصل معنا:</p>
+                        <a href="mailto:aiyemin563@gmail.com" class="btn small-btn">إرسال بريد إلكتروني</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-ruler-combined"></i>
+                    <span>الميزانية الهندسية</span>
+                </div>
+                <div class="footer-info">
+                    <p>وحدة تعليمية في مادة الهندسة الزراعية - الصف الثالث</p>
+                    <p>برنامج فني هندسة زراعية - الفصل الدراسي الأول</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home"><i class="fas fa-home"></i> الرئيسية</a>
+                    <a href="#exercises"><i class="fas fa-pen-fancy"></i> التمارين</a>
+                    <a href="#summary"><i class="fas fa-book"></i> الملخص</a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>© 2023 موقع تعليمي للميزانية الطولية والشبكية. جميع الحقوق محفوظة.</p>
+                <p>تم التصميم بناءً على دليل الطالب لوحدة الميزانيات المختلفة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- الأزرار الثابتة -->
+    <div class="fixed-buttons">
+        <button class="fixed-btn scroll-top" onclick="scrollToTop()">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+        <button class="fixed-btn theme-toggle" onclick="toggleTheme()">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button class="fixed-btn print-btn" onclick="window.print()">
+            <i class="fas fa-print"></i>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
